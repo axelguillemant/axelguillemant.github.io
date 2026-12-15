@@ -2,9 +2,9 @@
 # SAE104
 </div>
 >[!IMPORTANT]
-Un changement de nom de famille est en cours,
-j'ai alors nommé le repositorie Vandaelen, nom de famille actuel lors de la SAE,
-mais j'ai écrit Guillemant dans le portfolio pour ne pas à avoir à le modifier une fois le changement fait.
+>Un changement de nom de famille est en cours,
+>j'ai alors nommé le repositorie Vandaelen, nom de famille actuel lors de la SAE,
+>mais j'ai écrit Guillemant dans le portfolio pour ne pas à avoir à le modifier une fois le changement fait.
 
 
 ## Séance 1 : 
