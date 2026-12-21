@@ -20,3 +20,7 @@ A propos - CV - Portfolio - Projets
 
 Maintenant que la page principale index.html à une forme global et clair j'ai commencé à le remplir avec les infos personnelles.
 J'ai également crée mes 5 cases de competences dans la categorie portfolio puis j'ai crée les pages vierges des competences associées.
+
+J'ai ensuite modifier les paramètres de page pour mes pages annexes, titre de la page, logo de la page, puis j'ai modifier la barre lateral de gauche sur ses pages en fonction des compétences.
+
+
